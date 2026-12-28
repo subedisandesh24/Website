@@ -777,47 +777,38 @@
         </div>
     </section>
 
-    <p>A comprehensive, web-based statistical and biometric analysis platform engineered for agronomists, plant breeders, crop scientists, and agricultural researchers. It eliminates the need for complex programming syntax while providing rigorous, journal-grade analysis aligned strictly with international biometric standards (Gomez & Gomez, Cochran & Cox, Yan & Kang, and Dewey & Lu).</p>
-
-<h4>1. Experimental Designs & Multi-Stratum ANOVA</h4>
-<ul>
-    <li><i class="fas fa-check"></i> <strong>Complete Design Support:</strong> CRD, RCBD, Split-Plot, Strip-Plot, Split-Split-Plot, Strip-Split-Plot, and Incomplete Block (Alpha Lattice).</li>
-    <li><i class="fas fa-check"></i> <strong>1, 2, & 3-Factor Factorials:</strong> Full primary, secondary, and tertiary treatment factor modeling with flexible alias auto-detection.</li>
-    <li><i class="fas fa-check"></i> <strong>Multi-Stratum Error Partitioning:</strong> Exact stratum-specific F-tests using proper Error (a), (b), (c), and (d) denominators with Satterthwaite degrees of freedom for composite interaction errors.</li>
-    <li><i class="fas fa-check"></i> <strong>Alpha Lattice PBIB Analysis:</strong> Intra-block recovery of information via REML with automatic fallback to unadjusted arithmetic means.</li>
-</ul>
-
-<h4>2. Multi-Year Pooling & Diagnostic Guardrails</h4>
-<ul>
-    <li><i class="fas fa-check"></i> <strong>Multi-Year Trial Analysis:</strong> Handles single-year and multi-year trials (up to 3 years) via separate files or combined sheets with Year/Season identifiers.</li>
-    <li><i class="fas fa-check"></i> <strong>Homogeneity of Variances:</strong> Automatic exact 2-year F<sub>max</sub> tests and 3-year Bartlett’s &chi;<sup>2</sup> tests (with Cochran’s C-factor) to conditionally enforce or block invalid pooling.</li>
-    <li><i class="fas fa-check"></i> <strong>Residual & Higher-Stratum Diagnostics:</strong> Automated Shapiro-Wilk normality tests (on main plots, subplots, and residuals), Levene–Brown–Forsythe variance tests, Q-Q plots, and Residuals vs. Fitted plots.</li>
-    <li><i class="fas fa-check"></i> <strong>Gomez & Gomez Transformations:</strong> Built-in square root (&radic;(x + 0.5)), log<sub>10</sub>(x + 1), ln(x + 1), and Arcsine transformations (with 1/(4n) zero/hundred boundary correction).</li>
-    <li><i class="fas fa-check"></i> <strong>Non-Parametric Fallbacks:</strong> Kruskal-Wallis (CRD) and Friedman (RCBD) tests with protected rank-sum LSD when normality assumptions fail.</li>
-</ul>
-
-<h4>3. Mean Separation & Simple Effects</h4>
-<ul>
-    <li><i class="fas fa-check"></i> <strong>Post-Hoc Tests:</strong> Duncan’s Multiple Range Test (DMRT), Tukey’s HSD (family-wise Type I error control), and Fisher’s Protected LSD (&alpha; = 0.05).</li>
-    <li><i class="fas fa-check"></i> <strong>Interaction-Aware Mean Separation:</strong> Auto-suppression of misleading main effect lettering when interactions are significant.</li>
-    <li><i class="fas fa-check"></i> <strong>Simple Effects Slicing:</strong> Automatically partitions significant 2-way and 3-way interactions into exact within-level comparison tables.</li>
-</ul>
-
-<h4>4. Plant Breeding, Stability & GGE Biplots</h4>
-<ul>
-    <li><i class="fas fa-check"></i> <strong>GGE Biplot Suite:</strong> Interactive biplots including "Which-Won-Where" (polygon hull with perpendicular sector rays), Mean vs. Stability (AEC coordinate system), and Discriminativeness vs. Representativeness.</li>
-    <li><i class="fas fa-check"></i> <strong>AMMI & Stability Analysis:</strong> AMMI1 and AMMI2 biplots, Eberhart & Russell stability regression (b<sub>i</sub>, S<sup>2</sup><sub>di</sub>), AMMI Stability Value (ASV), and Yield Stability Index (YSI).</li>
-    <li><i class="fas fa-check"></i> <strong>Genetic Variability Metrics:</strong> Genotypic variance (V<sub>g</sub>), G &times; E variance (V<sub>ge</sub>), error variance (V<sub>e</sub>), GCV, PCV, broad-sense heritability (H<sup>2</sup> on plot and entry-mean bases), and Genetic Advance (GA / GAM %).</li>
-    <li><i class="fas fa-check"></i> <strong>Dual Correlation & Path Analysis:</strong> Phenotypic (r<sub>p</sub>) and Genotypic (r<sub>g</sub>) correlation matrices partitioned via MANOVA cross-products, paired with Dewey & Lu Path Analysis (direct/indirect effects and VIF collinearity diagnostics).</li>
-    <li><i class="fas fa-check"></i> <strong>Multivariate Clustering & PCA:</strong> Hierarchical clustering dendrograms with cluster mean profiles and PCA trait biplots.</li>
-</ul>
-
-<h4>5. Publication-Ready Reporting & Vector Exports</h4>
-<ul>
-    <li><i class="fas fa-check"></i> <strong>Formatted Excel Workbooks (.xlsx):</strong> Formatted statistical tables featuring journal-style borders (top, bottom, and double bottom lines), multi-tier column headers, and statistical notes.</li>
-    <li><i class="fas fa-check"></i> <strong>Complete Word Reports (.docx):</strong> One-click export of formatted ANOVA, diagnostic summaries, and simple-effects tables.</li>
-    <li><i class="fas fa-check"></i> <strong>High-Resolution & Vector Graphics:</strong> Publication-quality PNG (300 DPI), SVG vector graphics, and native, editable PowerPoint slides (.pptx) for presentation figures.</li>
-</ul>
+    <!-- 6) DATA ANALYSIS TOOL SECTION -->
+<section id="datatools" class="section-box">
+    <div class="app-box">
+        <h3>📊 Agricultural Statistical Suite & Interactive Analysis Portal</h3>
+        <p>A comprehensive, web-based statistical and biometric analysis platform engineered for agronomists, plant breeders, crop scientists, and agricultural researchers. It eliminates the need for complex programming syntax while providing rigorous, journal-grade analysis aligned strictly with international biometric standards (Gomez & Gomez, Cochran & Cox, Yan & Kang, and Dewey & Lu).</p>
+        
+        <p><strong>The platform provides interactive visualization tools, multi-stratum modeling, and core biometric capabilities:</strong></p>
+        
+        <ul>
+            <li><i class="fas fa-check"></i> <strong>Complete Experimental Design Support:</strong> CRD, RCBD, Split-Plot, Strip-Plot, Split-Split-Plot, Strip-Split-Plot, and Incomplete Block (Alpha Lattice).</li>
+            <li><i class="fas fa-check"></i> <strong>1, 2, & 3-Factor Factorials:</strong> Full primary, secondary, and tertiary treatment factor modeling with flexible alias auto-detection.</li>
+            <li><i class="fas fa-check"></i> <strong>Multi-Stratum Error Partitioning:</strong> Exact stratum-specific F-tests using proper Error (a), (b), (c), and (d) denominators with Satterthwaite degrees of freedom for composite interaction errors.</li>
+            <li><i class="fas fa-check"></i> <strong>Alpha Lattice PBIB Analysis:</strong> Intra-block recovery of information via REML with automatic fallback to unadjusted arithmetic means.</li>
+            <li><i class="fas fa-check"></i> <strong>Multi-Year Trial Analysis:</strong> Handles single-year and multi-year trials (up to 3 years) via separate files or combined sheets with Year/Season identifiers.</li>
+            <li><i class="fas fa-check"></i> <strong>Homogeneity of Variances:</strong> Automatic exact 2-year F<sub>max</sub> tests and 3-year Bartlett’s &chi;<sup>2</sup> tests (with Cochran’s C-factor) to conditionally enforce or block invalid pooling.</li>
+            <li><i class="fas fa-check"></i> <strong>Residual & Higher-Stratum Diagnostics:</strong> Automated Shapiro-Wilk normality tests (on main plots, subplots, and residuals), Levene–Brown–Forsythe variance tests, Q-Q plots, and Residuals vs. Fitted plots.</li>
+            <li><i class="fas fa-check"></i> <strong>Gomez & Gomez Transformations:</strong> Built-in square root (&radic;(x + 0.5)), log<sub>10</sub>(x + 1), ln(x + 1), and Arcsine transformations (with 1/(4n) zero/hundred boundary correction).</li>
+            <li><i class="fas fa-check"></i> <strong>Non-Parametric Fallbacks:</strong> Kruskal-Wallis (CRD) and Friedman (RCBD) tests with protected rank-sum LSD when normality assumptions fail.</li>
+            <li><i class="fas fa-check"></i> <strong>Mean Separation Tests:</strong> Duncan’s Multiple Range Test (DMRT), Tukey’s HSD (family-wise Type I error control), and Fisher’s Protected LSD (&alpha; = 0.05).</li>
+            <li><i class="fas fa-check"></i> <strong>Interaction Slicing & Simple Effects:</strong> Auto-suppression of misleading main effect lettering when interactions are significant, automatically partitioning them into exact within-level comparison tables.</li>
+            <li><i class="fas fa-check"></i> <strong>GGE Biplot Suite:</strong> Interactive biplots including "Which-Won-Where" (polygon hull with perpendicular sector rays), Mean vs. Stability (AEC coordinate system), and Discriminativeness vs. Representativeness.</li>
+            <li><i class="fas fa-check"></i> <strong>AMMI & Stability Analysis:</strong> AMMI1 and AMMI2 biplots, Eberhart & Russell stability regression (b<sub>i</sub>, S<sup>2</sup><sub>di</sub>), AMMI Stability Value (ASV), and Yield Stability Index (YSI).</li>
+            <li><i class="fas fa-check"></i> <strong>Quantitative Genetics Metrics:</strong> Genotypic variance (V<sub>g</sub>), G &times; E variance (V<sub>ge</sub>), error variance (V<sub>e</sub>), GCV, PCV, broad-sense heritability (H<sup>2</sup> on plot and entry-mean bases), and Genetic Advance (GA / GAM %).</li>
+            <li><i class="fas fa-check"></i> <strong>Dual Correlation & Path Analysis:</strong> Phenotypic (r<sub>p</sub>) and Genotypic (r<sub>g</sub>) correlation matrices partitioned via MANOVA cross-products, paired with Dewey & Lu Path Analysis (direct/indirect effects and VIF collinearity diagnostics).</li>
+            <li><i class="fas fa-check"></i> <strong>Multivariate Clustering & PCA:</strong> Hierarchical clustering dendrograms with cluster mean profiles and PCA trait biplots.</li>
+            <li><i class="fas fa-check"></i> <strong>Publication-Ready Reporting:</strong> Auto-formatted Excel workbooks (.xlsx) with journal-standard borders and multi-level headers, plus complete Word reports (.docx) for ANOVA and simple effects.</li>
+            <li><i class="fas fa-check"></i> <strong>High-Resolution Vector Graphics:</strong> Publication-quality PNG (300 DPI), SVG vector graphics, and native, fully editable PowerPoint slides (.pptx).</li>
+        </ul>
+        
+        <a href="https://actionresearchanalysis.shinyapps.io/Rcbdapp/" target="_blank" class="btn launch-btn"><i class="fas fa-rocket"></i> Launch Application</a>
+    </div>
+</section>
 
     <!-- 7) CONFERENCES SECTION -->
     <section id="conferences" class="section-box">
